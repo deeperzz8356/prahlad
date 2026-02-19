@@ -1,0 +1,1702 @@
+[
+  {
+    "timestamp": {
+      "$date": "2026-02-01T14:05:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 17326.95,
+    "hydrogen_sulfide_ppm": 138.1,
+    "carbon_monoxide_ppm": 3.65,
+    "oxygen_percent": 18.02,
+    "temperature_celsius": 17.22,
+    "humidity_percent": 49.6,
+    "pressure_hpa": 1020.36,
+    "water_level_cm": 11.16,
+    "device_id": "sensor-10",
+    "signal_strength": 93,
+    "battery_level": 20
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T14:03:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3727.19,
+    "hydrogen_sulfide_ppm": 67.42,
+    "carbon_monoxide_ppm": 3.43,
+    "oxygen_percent": 20.15,
+    "temperature_celsius": 28.1,
+    "humidity_percent": 54.52,
+    "pressure_hpa": 1020.46,
+    "water_level_cm": 3.94,
+    "device_id": "sensor-02",
+    "signal_strength": 50,
+    "battery_level": 95
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T14:01:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 1166.23,
+    "hydrogen_sulfide_ppm": 37.29,
+    "carbon_monoxide_ppm": 4.97,
+    "oxygen_percent": 19.74,
+    "temperature_celsius": 26.06,
+    "humidity_percent": 33.68,
+    "pressure_hpa": 997.79,
+    "water_level_cm": 19.78,
+    "device_id": "sensor-01",
+    "signal_strength": 47,
+    "battery_level": 24
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:59:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 1571.36,
+    "hydrogen_sulfide_ppm": 41.6,
+    "carbon_monoxide_ppm": 0.56,
+    "oxygen_percent": 20.11,
+    "temperature_celsius": 25.74,
+    "humidity_percent": 37.09,
+    "pressure_hpa": 1021.13,
+    "water_level_cm": 3.84,
+    "device_id": "sensor-10",
+    "signal_strength": 77,
+    "battery_level": 48
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:57:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 3858.49,
+    "hydrogen_sulfide_ppm": 75.31,
+    "carbon_monoxide_ppm": 2.07,
+    "oxygen_percent": 21.35,
+    "temperature_celsius": 27.76,
+    "humidity_percent": 43.99,
+    "pressure_hpa": 999.28,
+    "water_level_cm": 41.96,
+    "device_id": "sensor-02",
+    "signal_strength": 51,
+    "battery_level": 24
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:55:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 955.74,
+    "hydrogen_sulfide_ppm": 61.86,
+    "carbon_monoxide_ppm": 3.72,
+    "oxygen_percent": 19.74,
+    "temperature_celsius": 17.62,
+    "humidity_percent": 61.1,
+    "pressure_hpa": 1013.9,
+    "water_level_cm": 37.11,
+    "device_id": "sensor-09",
+    "signal_strength": 97,
+    "battery_level": 68
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:53:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3461.12,
+    "hydrogen_sulfide_ppm": 62.39,
+    "carbon_monoxide_ppm": 0.81,
+    "oxygen_percent": 20.21,
+    "temperature_celsius": 26.73,
+    "humidity_percent": 86.13,
+    "pressure_hpa": 1017.03,
+    "water_level_cm": 26.56,
+    "device_id": "sensor-06",
+    "signal_strength": 75,
+    "battery_level": 74
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:51:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 2112.45,
+    "hydrogen_sulfide_ppm": 12.54,
+    "carbon_monoxide_ppm": 3.68,
+    "oxygen_percent": 20.69,
+    "temperature_celsius": 18.94,
+    "humidity_percent": 40.18,
+    "pressure_hpa": 996.02,
+    "water_level_cm": 22.98,
+    "device_id": "sensor-07",
+    "signal_strength": 79,
+    "battery_level": 32
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:49:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 3818.44,
+    "hydrogen_sulfide_ppm": 20.47,
+    "carbon_monoxide_ppm": 1.69,
+    "oxygen_percent": 21.26,
+    "temperature_celsius": 21.34,
+    "humidity_percent": 47.88,
+    "pressure_hpa": 1004.08,
+    "water_level_cm": 30.13,
+    "device_id": "sensor-08",
+    "signal_strength": 52,
+    "battery_level": 44
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:47:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 3254.66,
+    "hydrogen_sulfide_ppm": 26.67,
+    "carbon_monoxide_ppm": 0.01,
+    "oxygen_percent": 20.99,
+    "temperature_celsius": 23.47,
+    "humidity_percent": 80.24,
+    "pressure_hpa": 1027.24,
+    "water_level_cm": 33.78,
+    "device_id": "sensor-03",
+    "signal_strength": 94,
+    "battery_level": 37
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:45:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 2656.57,
+    "hydrogen_sulfide_ppm": 40.74,
+    "carbon_monoxide_ppm": 4.05,
+    "oxygen_percent": 20.34,
+    "temperature_celsius": 16.59,
+    "humidity_percent": 89.34,
+    "pressure_hpa": 1020.68,
+    "water_level_cm": 2.37,
+    "device_id": "sensor-05",
+    "signal_strength": 82,
+    "battery_level": 28
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:43:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 2837.05,
+    "hydrogen_sulfide_ppm": 11.43,
+    "carbon_monoxide_ppm": 0.34,
+    "oxygen_percent": 20.94,
+    "temperature_celsius": 16.16,
+    "humidity_percent": 68.17,
+    "pressure_hpa": 1012.09,
+    "water_level_cm": 43.67,
+    "device_id": "sensor-09",
+    "signal_strength": 67,
+    "battery_level": 61
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:41:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 1981.33,
+    "hydrogen_sulfide_ppm": 66.94,
+    "carbon_monoxide_ppm": 2.85,
+    "oxygen_percent": 19.7,
+    "temperature_celsius": 21.44,
+    "humidity_percent": 51.48,
+    "pressure_hpa": 992.12,
+    "water_level_cm": 45.94,
+    "device_id": "sensor-07",
+    "signal_strength": 95,
+    "battery_level": 70
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:39:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 3604.89,
+    "hydrogen_sulfide_ppm": 48.39,
+    "carbon_monoxide_ppm": 1.38,
+    "oxygen_percent": 20.22,
+    "temperature_celsius": 15.07,
+    "humidity_percent": 79.22,
+    "pressure_hpa": 996.25,
+    "water_level_cm": 34.59,
+    "device_id": "sensor-02",
+    "signal_strength": 71,
+    "battery_level": 46
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:37:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 923.11,
+    "hydrogen_sulfide_ppm": 57.82,
+    "carbon_monoxide_ppm": 1.5,
+    "oxygen_percent": 20.56,
+    "temperature_celsius": 25.64,
+    "humidity_percent": 33.17,
+    "pressure_hpa": 1026.45,
+    "water_level_cm": 33.01,
+    "device_id": "sensor-02",
+    "signal_strength": 62,
+    "battery_level": 78
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:35:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 1218.44,
+    "hydrogen_sulfide_ppm": 43.03,
+    "carbon_monoxide_ppm": 0.65,
+    "oxygen_percent": 20.18,
+    "temperature_celsius": 27.0,
+    "humidity_percent": 36.0,
+    "pressure_hpa": 1007.03,
+    "water_level_cm": 33.53,
+    "device_id": "sensor-10",
+    "signal_strength": 77,
+    "battery_level": 24
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:33:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 1938.34,
+    "hydrogen_sulfide_ppm": 74.08,
+    "carbon_monoxide_ppm": 2.79,
+    "oxygen_percent": 21.19,
+    "temperature_celsius": 16.33,
+    "humidity_percent": 39.06,
+    "pressure_hpa": 1029.94,
+    "water_level_cm": 43.41,
+    "device_id": "sensor-02",
+    "signal_strength": 88,
+    "battery_level": 33
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:31:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 1406.85,
+    "hydrogen_sulfide_ppm": 74.02,
+    "carbon_monoxide_ppm": 1.76,
+    "oxygen_percent": 20.99,
+    "temperature_celsius": 24.65,
+    "humidity_percent": 88.13,
+    "pressure_hpa": 1025.88,
+    "water_level_cm": 16.62,
+    "device_id": "sensor-09",
+    "signal_strength": 67,
+    "battery_level": 29
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:29:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 2318.9,
+    "hydrogen_sulfide_ppm": 57.24,
+    "carbon_monoxide_ppm": 2.58,
+    "oxygen_percent": 21.39,
+    "temperature_celsius": 27.79,
+    "humidity_percent": 78.88,
+    "pressure_hpa": 993.57,
+    "water_level_cm": 2.35,
+    "device_id": "sensor-03",
+    "signal_strength": 76,
+    "battery_level": 88
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:27:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 1138.21,
+    "hydrogen_sulfide_ppm": 35.82,
+    "carbon_monoxide_ppm": 3.02,
+    "oxygen_percent": 20.72,
+    "temperature_celsius": 26.88,
+    "humidity_percent": 88.04,
+    "pressure_hpa": 1007.95,
+    "water_level_cm": 29.27,
+    "device_id": "sensor-09",
+    "signal_strength": 44,
+    "battery_level": 55
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:25:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3579.66,
+    "hydrogen_sulfide_ppm": 45.05,
+    "carbon_monoxide_ppm": 0.72,
+    "oxygen_percent": 19.9,
+    "temperature_celsius": 15.22,
+    "humidity_percent": 68.32,
+    "pressure_hpa": 999.1,
+    "water_level_cm": 32.84,
+    "device_id": "sensor-03",
+    "signal_strength": 80,
+    "battery_level": 98
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:23:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 1203.01,
+    "hydrogen_sulfide_ppm": 25.83,
+    "carbon_monoxide_ppm": 2.65,
+    "oxygen_percent": 20.93,
+    "temperature_celsius": 20.65,
+    "humidity_percent": 58.81,
+    "pressure_hpa": 1012.63,
+    "water_level_cm": 19.5,
+    "device_id": "sensor-04",
+    "signal_strength": 84,
+    "battery_level": 41
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:21:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3908.32,
+    "hydrogen_sulfide_ppm": 79.08,
+    "carbon_monoxide_ppm": 1.55,
+    "oxygen_percent": 19.61,
+    "temperature_celsius": 28.27,
+    "humidity_percent": 55.67,
+    "pressure_hpa": 1006.23,
+    "water_level_cm": 43.91,
+    "device_id": "sensor-03",
+    "signal_strength": 47,
+    "battery_level": 95
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:19:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 14550.21,
+    "hydrogen_sulfide_ppm": 199.99,
+    "carbon_monoxide_ppm": 3.12,
+    "oxygen_percent": 17.66,
+    "temperature_celsius": 29.47,
+    "humidity_percent": 84.49,
+    "pressure_hpa": 1016.02,
+    "water_level_cm": 4.59,
+    "device_id": "sensor-07",
+    "signal_strength": 41,
+    "battery_level": 33
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:17:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 2985.29,
+    "hydrogen_sulfide_ppm": 30.65,
+    "carbon_monoxide_ppm": 0.97,
+    "oxygen_percent": 20.39,
+    "temperature_celsius": 21.07,
+    "humidity_percent": 34.28,
+    "pressure_hpa": 1003.86,
+    "water_level_cm": 18.55,
+    "device_id": "sensor-07",
+    "signal_strength": 70,
+    "battery_level": 84
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:15:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 2347.56,
+    "hydrogen_sulfide_ppm": 23.78,
+    "carbon_monoxide_ppm": 0.0,
+    "oxygen_percent": 20.73,
+    "temperature_celsius": 17.12,
+    "humidity_percent": 40.12,
+    "pressure_hpa": 1001.4,
+    "water_level_cm": 18.01,
+    "device_id": "sensor-02",
+    "signal_strength": 73,
+    "battery_level": 44
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:13:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 19322.89,
+    "hydrogen_sulfide_ppm": 219.52,
+    "carbon_monoxide_ppm": 1.19,
+    "oxygen_percent": 17.58,
+    "temperature_celsius": 27.14,
+    "humidity_percent": 80.93,
+    "pressure_hpa": 1004.37,
+    "water_level_cm": 12.56,
+    "device_id": "sensor-07",
+    "signal_strength": 68,
+    "battery_level": 33
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:11:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 1947.42,
+    "hydrogen_sulfide_ppm": 38.45,
+    "carbon_monoxide_ppm": 1.19,
+    "oxygen_percent": 21.49,
+    "temperature_celsius": 18.53,
+    "humidity_percent": 46.31,
+    "pressure_hpa": 1011.04,
+    "water_level_cm": 22.37,
+    "device_id": "sensor-04",
+    "signal_strength": 81,
+    "battery_level": 75
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:09:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 12395.07,
+    "hydrogen_sulfide_ppm": 125.27,
+    "carbon_monoxide_ppm": 3.66,
+    "oxygen_percent": 17.23,
+    "temperature_celsius": 24.1,
+    "humidity_percent": 84.3,
+    "pressure_hpa": 1029.99,
+    "water_level_cm": 21.93,
+    "device_id": "sensor-01",
+    "signal_strength": 58,
+    "battery_level": 55
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:07:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 2905.34,
+    "hydrogen_sulfide_ppm": 42.14,
+    "carbon_monoxide_ppm": 4.78,
+    "oxygen_percent": 20.58,
+    "temperature_celsius": 20.38,
+    "humidity_percent": 80.13,
+    "pressure_hpa": 996.32,
+    "water_level_cm": 37.22,
+    "device_id": "sensor-05",
+    "signal_strength": 100,
+    "battery_level": 76
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:05:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 2929.61,
+    "hydrogen_sulfide_ppm": 63.32,
+    "carbon_monoxide_ppm": 3.74,
+    "oxygen_percent": 20.07,
+    "temperature_celsius": 27.91,
+    "humidity_percent": 33.26,
+    "pressure_hpa": 995.28,
+    "water_level_cm": 28.73,
+    "device_id": "sensor-10",
+    "signal_strength": 43,
+    "battery_level": 53
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:03:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 2234.18,
+    "hydrogen_sulfide_ppm": 17.46,
+    "carbon_monoxide_ppm": 3.14,
+    "oxygen_percent": 20.4,
+    "temperature_celsius": 19.51,
+    "humidity_percent": 31.77,
+    "pressure_hpa": 994.62,
+    "water_level_cm": 28.27,
+    "device_id": "sensor-09",
+    "signal_strength": 91,
+    "battery_level": 69
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:01:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 15414.85,
+    "hydrogen_sulfide_ppm": 210.27,
+    "carbon_monoxide_ppm": 1.88,
+    "oxygen_percent": 17.92,
+    "temperature_celsius": 18.49,
+    "humidity_percent": 73.52,
+    "pressure_hpa": 998.72,
+    "water_level_cm": 17.22,
+    "device_id": "sensor-08",
+    "signal_strength": 67,
+    "battery_level": 85
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:59:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 2176.82,
+    "hydrogen_sulfide_ppm": 34.69,
+    "carbon_monoxide_ppm": 1.99,
+    "oxygen_percent": 20.17,
+    "temperature_celsius": 19.47,
+    "humidity_percent": 48.28,
+    "pressure_hpa": 1012.89,
+    "water_level_cm": 22.27,
+    "device_id": "sensor-04",
+    "signal_strength": 78,
+    "battery_level": 42
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:57:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 1083.46,
+    "hydrogen_sulfide_ppm": 48.08,
+    "carbon_monoxide_ppm": 1.7,
+    "oxygen_percent": 21.49,
+    "temperature_celsius": 21.19,
+    "humidity_percent": 86.01,
+    "pressure_hpa": 1017.19,
+    "water_level_cm": 7.09,
+    "device_id": "sensor-07",
+    "signal_strength": 48,
+    "battery_level": 99
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:55:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3670.97,
+    "hydrogen_sulfide_ppm": 62.39,
+    "carbon_monoxide_ppm": 0.95,
+    "oxygen_percent": 20.39,
+    "temperature_celsius": 23.88,
+    "humidity_percent": 45.0,
+    "pressure_hpa": 1018.14,
+    "water_level_cm": 35.42,
+    "device_id": "sensor-10",
+    "signal_strength": 96,
+    "battery_level": 97
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:53:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 2909.54,
+    "hydrogen_sulfide_ppm": 19.51,
+    "carbon_monoxide_ppm": 0.31,
+    "oxygen_percent": 20.18,
+    "temperature_celsius": 25.3,
+    "humidity_percent": 49.51,
+    "pressure_hpa": 1002.23,
+    "water_level_cm": 12.64,
+    "device_id": "sensor-04",
+    "signal_strength": 89,
+    "battery_level": 25
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:51:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3267.04,
+    "hydrogen_sulfide_ppm": 68.62,
+    "carbon_monoxide_ppm": 1.32,
+    "oxygen_percent": 20.0,
+    "temperature_celsius": 17.73,
+    "humidity_percent": 79.27,
+    "pressure_hpa": 999.36,
+    "water_level_cm": 43.54,
+    "device_id": "sensor-02",
+    "signal_strength": 87,
+    "battery_level": 66
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:49:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 2098.96,
+    "hydrogen_sulfide_ppm": 14.13,
+    "carbon_monoxide_ppm": 3.93,
+    "oxygen_percent": 19.51,
+    "temperature_celsius": 21.31,
+    "humidity_percent": 36.61,
+    "pressure_hpa": 990.68,
+    "water_level_cm": 43.27,
+    "device_id": "sensor-03",
+    "signal_strength": 84,
+    "battery_level": 46
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:47:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3831.44,
+    "hydrogen_sulfide_ppm": 42.28,
+    "carbon_monoxide_ppm": 3.06,
+    "oxygen_percent": 21.15,
+    "temperature_celsius": 23.92,
+    "humidity_percent": 89.05,
+    "pressure_hpa": 995.04,
+    "water_level_cm": 28.7,
+    "device_id": "sensor-04",
+    "signal_strength": 74,
+    "battery_level": 40
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:45:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 1929.51,
+    "hydrogen_sulfide_ppm": 76.48,
+    "carbon_monoxide_ppm": 2.08,
+    "oxygen_percent": 19.75,
+    "temperature_celsius": 18.76,
+    "humidity_percent": 42.91,
+    "pressure_hpa": 1028.27,
+    "water_level_cm": 15.32,
+    "device_id": "sensor-06",
+    "signal_strength": 90,
+    "battery_level": 41
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:43:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 1155.35,
+    "hydrogen_sulfide_ppm": 44.73,
+    "carbon_monoxide_ppm": 4.74,
+    "oxygen_percent": 20.35,
+    "temperature_celsius": 23.27,
+    "humidity_percent": 66.14,
+    "pressure_hpa": 1026.51,
+    "water_level_cm": 0.17,
+    "device_id": "sensor-03",
+    "signal_strength": 88,
+    "battery_level": 45
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:41:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3917.54,
+    "hydrogen_sulfide_ppm": 66.12,
+    "carbon_monoxide_ppm": 1.8,
+    "oxygen_percent": 20.92,
+    "temperature_celsius": 24.86,
+    "humidity_percent": 44.05,
+    "pressure_hpa": 1028.1,
+    "water_level_cm": 43.84,
+    "device_id": "sensor-02",
+    "signal_strength": 68,
+    "battery_level": 21
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:39:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 2810.95,
+    "hydrogen_sulfide_ppm": 30.39,
+    "carbon_monoxide_ppm": 4.84,
+    "oxygen_percent": 20.69,
+    "temperature_celsius": 24.32,
+    "humidity_percent": 37.66,
+    "pressure_hpa": 993.26,
+    "water_level_cm": 30.76,
+    "device_id": "sensor-06",
+    "signal_strength": 74,
+    "battery_level": 76
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:37:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 1631.39,
+    "hydrogen_sulfide_ppm": 27.66,
+    "carbon_monoxide_ppm": 1.88,
+    "oxygen_percent": 20.57,
+    "temperature_celsius": 28.13,
+    "humidity_percent": 76.23,
+    "pressure_hpa": 1010.22,
+    "water_level_cm": 10.91,
+    "device_id": "sensor-10",
+    "signal_strength": 86,
+    "battery_level": 21
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:35:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 1974.88,
+    "hydrogen_sulfide_ppm": 13.21,
+    "carbon_monoxide_ppm": 0.77,
+    "oxygen_percent": 21.5,
+    "temperature_celsius": 19.32,
+    "humidity_percent": 54.12,
+    "pressure_hpa": 995.23,
+    "water_level_cm": 9.22,
+    "device_id": "sensor-09",
+    "signal_strength": 51,
+    "battery_level": 25
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:33:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 2773.79,
+    "hydrogen_sulfide_ppm": 51.45,
+    "carbon_monoxide_ppm": 3.16,
+    "oxygen_percent": 20.35,
+    "temperature_celsius": 29.42,
+    "humidity_percent": 77.48,
+    "pressure_hpa": 1025.85,
+    "water_level_cm": 5.31,
+    "device_id": "sensor-10",
+    "signal_strength": 76,
+    "battery_level": 56
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:31:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3757.48,
+    "hydrogen_sulfide_ppm": 68.97,
+    "carbon_monoxide_ppm": 0.85,
+    "oxygen_percent": 20.43,
+    "temperature_celsius": 24.36,
+    "humidity_percent": 75.21,
+    "pressure_hpa": 1012.88,
+    "water_level_cm": 30.92,
+    "device_id": "sensor-07",
+    "signal_strength": 82,
+    "battery_level": 42
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:29:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 11579.62,
+    "hydrogen_sulfide_ppm": 107.75,
+    "carbon_monoxide_ppm": 0.85,
+    "oxygen_percent": 17.61,
+    "temperature_celsius": 29.95,
+    "humidity_percent": 60.49,
+    "pressure_hpa": 1003.73,
+    "water_level_cm": 30.89,
+    "device_id": "sensor-03",
+    "signal_strength": 62,
+    "battery_level": 72
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:27:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3313.8,
+    "hydrogen_sulfide_ppm": 61.48,
+    "carbon_monoxide_ppm": 3.47,
+    "oxygen_percent": 21.13,
+    "temperature_celsius": 19.88,
+    "humidity_percent": 48.42,
+    "pressure_hpa": 994.99,
+    "water_level_cm": 8.11,
+    "device_id": "sensor-03",
+    "signal_strength": 77,
+    "battery_level": 88
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:25:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 3373.89,
+    "hydrogen_sulfide_ppm": 72.91,
+    "carbon_monoxide_ppm": 3.67,
+    "oxygen_percent": 20.17,
+    "temperature_celsius": 29.7,
+    "humidity_percent": 83.74,
+    "pressure_hpa": 1005.62,
+    "water_level_cm": 20.9,
+    "device_id": "sensor-10",
+    "signal_strength": 62,
+    "battery_level": 31
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:23:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 2332.26,
+    "hydrogen_sulfide_ppm": 63.27,
+    "carbon_monoxide_ppm": 4.34,
+    "oxygen_percent": 20.49,
+    "temperature_celsius": 27.92,
+    "humidity_percent": 70.69,
+    "pressure_hpa": 1016.76,
+    "water_level_cm": 20.11,
+    "device_id": "sensor-09",
+    "signal_strength": 66,
+    "battery_level": 61
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:21:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 1918.46,
+    "hydrogen_sulfide_ppm": 31.0,
+    "carbon_monoxide_ppm": 0.78,
+    "oxygen_percent": 19.56,
+    "temperature_celsius": 22.59,
+    "humidity_percent": 65.63,
+    "pressure_hpa": 991.97,
+    "water_level_cm": 21.81,
+    "device_id": "sensor-02",
+    "signal_strength": 92,
+    "battery_level": 75
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:19:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 3134.53,
+    "hydrogen_sulfide_ppm": 19.13,
+    "carbon_monoxide_ppm": 3.2,
+    "oxygen_percent": 20.53,
+    "temperature_celsius": 17.04,
+    "humidity_percent": 36.26,
+    "pressure_hpa": 1000.2,
+    "water_level_cm": 49.02,
+    "device_id": "sensor-05",
+    "signal_strength": 56,
+    "battery_level": 68
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:17:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 1543.37,
+    "hydrogen_sulfide_ppm": 53.06,
+    "carbon_monoxide_ppm": 4.73,
+    "oxygen_percent": 21.04,
+    "temperature_celsius": 22.31,
+    "humidity_percent": 53.0,
+    "pressure_hpa": 1002.36,
+    "water_level_cm": 49.93,
+    "device_id": "sensor-10",
+    "signal_strength": 67,
+    "battery_level": 99
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:15:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 1024.8,
+    "hydrogen_sulfide_ppm": 51.15,
+    "carbon_monoxide_ppm": 0.77,
+    "oxygen_percent": 20.44,
+    "temperature_celsius": 17.6,
+    "humidity_percent": 70.11,
+    "pressure_hpa": 1015.05,
+    "water_level_cm": 23.62,
+    "device_id": "sensor-08",
+    "signal_strength": 68,
+    "battery_level": 33
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:13:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 2227.11,
+    "hydrogen_sulfide_ppm": 34.95,
+    "carbon_monoxide_ppm": 3.47,
+    "oxygen_percent": 20.1,
+    "temperature_celsius": 24.54,
+    "humidity_percent": 66.29,
+    "pressure_hpa": 996.23,
+    "water_level_cm": 41.08,
+    "device_id": "sensor-03",
+    "signal_strength": 50,
+    "battery_level": 44
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:11:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 1504.18,
+    "hydrogen_sulfide_ppm": 72.67,
+    "carbon_monoxide_ppm": 2.63,
+    "oxygen_percent": 20.96,
+    "temperature_celsius": 21.22,
+    "humidity_percent": 60.81,
+    "pressure_hpa": 996.2,
+    "water_level_cm": 38.9,
+    "device_id": "sensor-05",
+    "signal_strength": 89,
+    "battery_level": 64
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:09:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 3183.56,
+    "hydrogen_sulfide_ppm": 27.7,
+    "carbon_monoxide_ppm": 4.01,
+    "oxygen_percent": 21.17,
+    "temperature_celsius": 19.25,
+    "humidity_percent": 61.14,
+    "pressure_hpa": 1027.51,
+    "water_level_cm": 30.72,
+    "device_id": "sensor-08",
+    "signal_strength": 47,
+    "battery_level": 57
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:07:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 2186.96,
+    "hydrogen_sulfide_ppm": 56.97,
+    "carbon_monoxide_ppm": 2.13,
+    "oxygen_percent": 19.82,
+    "temperature_celsius": 25.28,
+    "humidity_percent": 78.54,
+    "pressure_hpa": 998.62,
+    "water_level_cm": 38.24,
+    "device_id": "sensor-07",
+    "signal_strength": 67,
+    "battery_level": 40
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:05:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 1916.97,
+    "hydrogen_sulfide_ppm": 39.66,
+    "carbon_monoxide_ppm": 3.94,
+    "oxygen_percent": 20.91,
+    "temperature_celsius": 20.84,
+    "humidity_percent": 36.0,
+    "pressure_hpa": 1008.92,
+    "water_level_cm": 44.37,
+    "device_id": "sensor-05",
+    "signal_strength": 68,
+    "battery_level": 26
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:03:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 845.92,
+    "hydrogen_sulfide_ppm": 19.47,
+    "carbon_monoxide_ppm": 0.56,
+    "oxygen_percent": 21.14,
+    "temperature_celsius": 17.01,
+    "humidity_percent": 60.65,
+    "pressure_hpa": 1028.74,
+    "water_level_cm": 29.45,
+    "device_id": "sensor-03",
+    "signal_strength": 52,
+    "battery_level": 48
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:01:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 13979.97,
+    "hydrogen_sulfide_ppm": 149.81,
+    "carbon_monoxide_ppm": 3.92,
+    "oxygen_percent": 17.85,
+    "temperature_celsius": 19.49,
+    "humidity_percent": 54.6,
+    "pressure_hpa": 1016.24,
+    "water_level_cm": 20.78,
+    "device_id": "sensor-04",
+    "signal_strength": 91,
+    "battery_level": 21
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:59:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 1796.78,
+    "hydrogen_sulfide_ppm": 61.68,
+    "carbon_monoxide_ppm": 2.43,
+    "oxygen_percent": 20.39,
+    "temperature_celsius": 23.59,
+    "humidity_percent": 86.9,
+    "pressure_hpa": 1024.76,
+    "water_level_cm": 1.55,
+    "device_id": "sensor-07",
+    "signal_strength": 87,
+    "battery_level": 77
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:57:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 3172.56,
+    "hydrogen_sulfide_ppm": 27.69,
+    "carbon_monoxide_ppm": 1.82,
+    "oxygen_percent": 19.95,
+    "temperature_celsius": 29.1,
+    "humidity_percent": 46.03,
+    "pressure_hpa": 1010.72,
+    "water_level_cm": 33.03,
+    "device_id": "sensor-01",
+    "signal_strength": 62,
+    "battery_level": 51
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:55:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 2157.67,
+    "hydrogen_sulfide_ppm": 58.73,
+    "carbon_monoxide_ppm": 2.25,
+    "oxygen_percent": 20.98,
+    "temperature_celsius": 17.6,
+    "humidity_percent": 53.1,
+    "pressure_hpa": 1024.81,
+    "water_level_cm": 14.25,
+    "device_id": "sensor-10",
+    "signal_strength": 97,
+    "battery_level": 77
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:53:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 3902.37,
+    "hydrogen_sulfide_ppm": 14.9,
+    "carbon_monoxide_ppm": 4.66,
+    "oxygen_percent": 21.0,
+    "temperature_celsius": 16.46,
+    "humidity_percent": 33.65,
+    "pressure_hpa": 1009.29,
+    "water_level_cm": 8.76,
+    "device_id": "sensor-05",
+    "signal_strength": 75,
+    "battery_level": 84
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:51:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 2660.82,
+    "hydrogen_sulfide_ppm": 69.57,
+    "carbon_monoxide_ppm": 4.94,
+    "oxygen_percent": 20.47,
+    "temperature_celsius": 28.93,
+    "humidity_percent": 65.31,
+    "pressure_hpa": 1023.25,
+    "water_level_cm": 46.83,
+    "device_id": "sensor-03",
+    "signal_strength": 73,
+    "battery_level": 38
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:49:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 866.48,
+    "hydrogen_sulfide_ppm": 30.29,
+    "carbon_monoxide_ppm": 0.6,
+    "oxygen_percent": 20.73,
+    "temperature_celsius": 23.96,
+    "humidity_percent": 82.09,
+    "pressure_hpa": 994.04,
+    "water_level_cm": 3.49,
+    "device_id": "sensor-08",
+    "signal_strength": 72,
+    "battery_level": 31
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:47:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3961.96,
+    "hydrogen_sulfide_ppm": 13.43,
+    "carbon_monoxide_ppm": 0.42,
+    "oxygen_percent": 20.69,
+    "temperature_celsius": 24.35,
+    "humidity_percent": 77.26,
+    "pressure_hpa": 1017.03,
+    "water_level_cm": 5.16,
+    "device_id": "sensor-04",
+    "signal_strength": 76,
+    "battery_level": 71
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:45:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3942.34,
+    "hydrogen_sulfide_ppm": 27.06,
+    "carbon_monoxide_ppm": 3.17,
+    "oxygen_percent": 19.8,
+    "temperature_celsius": 27.75,
+    "humidity_percent": 83.42,
+    "pressure_hpa": 1006.91,
+    "water_level_cm": 27.23,
+    "device_id": "sensor-08",
+    "signal_strength": 74,
+    "battery_level": 37
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:43:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 8301.33,
+    "hydrogen_sulfide_ppm": 153.26,
+    "carbon_monoxide_ppm": 2.32,
+    "oxygen_percent": 18.71,
+    "temperature_celsius": 17.46,
+    "humidity_percent": 83.6,
+    "pressure_hpa": 995.11,
+    "water_level_cm": 8.38,
+    "device_id": "sensor-10",
+    "signal_strength": 98,
+    "battery_level": 72
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:41:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 1113.98,
+    "hydrogen_sulfide_ppm": 67.19,
+    "carbon_monoxide_ppm": 3.33,
+    "oxygen_percent": 20.17,
+    "temperature_celsius": 21.44,
+    "humidity_percent": 61.74,
+    "pressure_hpa": 1029.24,
+    "water_level_cm": 11.45,
+    "device_id": "sensor-05",
+    "signal_strength": 50,
+    "battery_level": 39
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:39:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 12593.09,
+    "hydrogen_sulfide_ppm": 115.32,
+    "carbon_monoxide_ppm": 3.35,
+    "oxygen_percent": 17.27,
+    "temperature_celsius": 16.34,
+    "humidity_percent": 53.16,
+    "pressure_hpa": 1009.52,
+    "water_level_cm": 1.76,
+    "device_id": "sensor-05",
+    "signal_strength": 54,
+    "battery_level": 65
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:37:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3396.25,
+    "hydrogen_sulfide_ppm": 79.27,
+    "carbon_monoxide_ppm": 1.1,
+    "oxygen_percent": 21.42,
+    "temperature_celsius": 18.64,
+    "humidity_percent": 36.75,
+    "pressure_hpa": 1017.07,
+    "water_level_cm": 17.2,
+    "device_id": "sensor-04",
+    "signal_strength": 43,
+    "battery_level": 61
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:35:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 3476.78,
+    "hydrogen_sulfide_ppm": 62.65,
+    "carbon_monoxide_ppm": 0.33,
+    "oxygen_percent": 20.89,
+    "temperature_celsius": 15.48,
+    "humidity_percent": 78.3,
+    "pressure_hpa": 992.43,
+    "water_level_cm": 14.65,
+    "device_id": "sensor-03",
+    "signal_strength": 88,
+    "battery_level": 75
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:33:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3637.47,
+    "hydrogen_sulfide_ppm": 24.41,
+    "carbon_monoxide_ppm": 2.73,
+    "oxygen_percent": 21.24,
+    "temperature_celsius": 23.28,
+    "humidity_percent": 72.15,
+    "pressure_hpa": 1019.9,
+    "water_level_cm": 49.57,
+    "device_id": "sensor-06",
+    "signal_strength": 61,
+    "battery_level": 33
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:31:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 18900.22,
+    "hydrogen_sulfide_ppm": 138.32,
+    "carbon_monoxide_ppm": 4.61,
+    "oxygen_percent": 18.03,
+    "temperature_celsius": 26.77,
+    "humidity_percent": 31.35,
+    "pressure_hpa": 1005.88,
+    "water_level_cm": 1.06,
+    "device_id": "sensor-08",
+    "signal_strength": 77,
+    "battery_level": 90
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:29:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 1297.52,
+    "hydrogen_sulfide_ppm": 28.13,
+    "carbon_monoxide_ppm": 0.25,
+    "oxygen_percent": 20.39,
+    "temperature_celsius": 19.89,
+    "humidity_percent": 89.13,
+    "pressure_hpa": 997.79,
+    "water_level_cm": 2.51,
+    "device_id": "sensor-05",
+    "signal_strength": 46,
+    "battery_level": 95
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:27:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3233.6,
+    "hydrogen_sulfide_ppm": 61.71,
+    "carbon_monoxide_ppm": 4.97,
+    "oxygen_percent": 19.66,
+    "temperature_celsius": 22.93,
+    "humidity_percent": 54.88,
+    "pressure_hpa": 996.53,
+    "water_level_cm": 14.86,
+    "device_id": "sensor-06",
+    "signal_strength": 76,
+    "battery_level": 99
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:25:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 2418.67,
+    "hydrogen_sulfide_ppm": 33.57,
+    "carbon_monoxide_ppm": 0.26,
+    "oxygen_percent": 20.79,
+    "temperature_celsius": 18.05,
+    "humidity_percent": 68.81,
+    "pressure_hpa": 995.25,
+    "water_level_cm": 21.03,
+    "device_id": "sensor-04",
+    "signal_strength": 61,
+    "battery_level": 85
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:23:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 3546.89,
+    "hydrogen_sulfide_ppm": 49.16,
+    "carbon_monoxide_ppm": 3.87,
+    "oxygen_percent": 19.55,
+    "temperature_celsius": 19.55,
+    "humidity_percent": 41.78,
+    "pressure_hpa": 1010.22,
+    "water_level_cm": 21.67,
+    "device_id": "sensor-01",
+    "signal_strength": 80,
+    "battery_level": 70
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:21:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 12813.55,
+    "hydrogen_sulfide_ppm": 202.5,
+    "carbon_monoxide_ppm": 2.78,
+    "oxygen_percent": 17.54,
+    "temperature_celsius": 27.13,
+    "humidity_percent": 45.61,
+    "pressure_hpa": 997.78,
+    "water_level_cm": 2.24,
+    "device_id": "sensor-07",
+    "signal_strength": 96,
+    "battery_level": 76
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:19:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 1644.02,
+    "hydrogen_sulfide_ppm": 10.87,
+    "carbon_monoxide_ppm": 0.06,
+    "oxygen_percent": 19.84,
+    "temperature_celsius": 15.03,
+    "humidity_percent": 62.21,
+    "pressure_hpa": 1027.4,
+    "water_level_cm": 34.66,
+    "device_id": "sensor-03",
+    "signal_strength": 52,
+    "battery_level": 80
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:17:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 2642.18,
+    "hydrogen_sulfide_ppm": 58.76,
+    "carbon_monoxide_ppm": 0.15,
+    "oxygen_percent": 21.09,
+    "temperature_celsius": 16.11,
+    "humidity_percent": 67.89,
+    "pressure_hpa": 1015.49,
+    "water_level_cm": 45.91,
+    "device_id": "sensor-10",
+    "signal_strength": 95,
+    "battery_level": 42
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:15:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 1482.24,
+    "hydrogen_sulfide_ppm": 64.33,
+    "carbon_monoxide_ppm": 1.93,
+    "oxygen_percent": 21.3,
+    "temperature_celsius": 27.93,
+    "humidity_percent": 71.41,
+    "pressure_hpa": 1011.66,
+    "water_level_cm": 2.14,
+    "device_id": "sensor-09",
+    "signal_strength": 56,
+    "battery_level": 28
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:13:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 2631.52,
+    "hydrogen_sulfide_ppm": 73.26,
+    "carbon_monoxide_ppm": 1.32,
+    "oxygen_percent": 20.55,
+    "temperature_celsius": 22.69,
+    "humidity_percent": 75.81,
+    "pressure_hpa": 1029.08,
+    "water_level_cm": 19.17,
+    "device_id": "sensor-10",
+    "signal_strength": 75,
+    "battery_level": 75
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:11:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 3953.81,
+    "hydrogen_sulfide_ppm": 33.94,
+    "carbon_monoxide_ppm": 4.68,
+    "oxygen_percent": 20.94,
+    "temperature_celsius": 21.45,
+    "humidity_percent": 36.39,
+    "pressure_hpa": 1023.89,
+    "water_level_cm": 19.22,
+    "device_id": "sensor-09",
+    "signal_strength": 63,
+    "battery_level": 90
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:09:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 2060.99,
+    "hydrogen_sulfide_ppm": 77.35,
+    "carbon_monoxide_ppm": 3.19,
+    "oxygen_percent": 20.69,
+    "temperature_celsius": 18.46,
+    "humidity_percent": 72.33,
+    "pressure_hpa": 1026.5,
+    "water_level_cm": 34.77,
+    "device_id": "sensor-01",
+    "signal_strength": 47,
+    "battery_level": 49
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:07:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 2513.51,
+    "hydrogen_sulfide_ppm": 40.85,
+    "carbon_monoxide_ppm": 0.04,
+    "oxygen_percent": 20.21,
+    "temperature_celsius": 23.78,
+    "humidity_percent": 60.38,
+    "pressure_hpa": 1010.09,
+    "water_level_cm": 18.91,
+    "device_id": "sensor-06",
+    "signal_strength": 97,
+    "battery_level": 61
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:05:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3129.9,
+    "hydrogen_sulfide_ppm": 73.28,
+    "carbon_monoxide_ppm": 2.63,
+    "oxygen_percent": 20.17,
+    "temperature_celsius": 20.94,
+    "humidity_percent": 33.15,
+    "pressure_hpa": 1011.05,
+    "water_level_cm": 8.89,
+    "device_id": "sensor-02",
+    "signal_strength": 94,
+    "battery_level": 53
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:03:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 1790.8,
+    "hydrogen_sulfide_ppm": 57.03,
+    "carbon_monoxide_ppm": 4.13,
+    "oxygen_percent": 21.49,
+    "temperature_celsius": 22.81,
+    "humidity_percent": 55.14,
+    "pressure_hpa": 1022.42,
+    "water_level_cm": 16.42,
+    "device_id": "sensor-10",
+    "signal_strength": 66,
+    "battery_level": 84
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:01:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3046.56,
+    "hydrogen_sulfide_ppm": 20.72,
+    "carbon_monoxide_ppm": 4.88,
+    "oxygen_percent": 20.65,
+    "temperature_celsius": 29.45,
+    "humidity_percent": 85.08,
+    "pressure_hpa": 994.96,
+    "water_level_cm": 3.16,
+    "device_id": "sensor-06",
+    "signal_strength": 54,
+    "battery_level": 98
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:59:46.561087Z"
+    },
+    "location_id": "site-002",
+    "methane_ppm": 19322.14,
+    "hydrogen_sulfide_ppm": 167.04,
+    "carbon_monoxide_ppm": 1.45,
+    "oxygen_percent": 18.41,
+    "temperature_celsius": 16.18,
+    "humidity_percent": 37.23,
+    "pressure_hpa": 990.11,
+    "water_level_cm": 35.98,
+    "device_id": "sensor-02",
+    "signal_strength": 43,
+    "battery_level": 80
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:57:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3162.82,
+    "hydrogen_sulfide_ppm": 40.55,
+    "carbon_monoxide_ppm": 1.75,
+    "oxygen_percent": 20.74,
+    "temperature_celsius": 27.13,
+    "humidity_percent": 34.71,
+    "pressure_hpa": 1015.18,
+    "water_level_cm": 4.86,
+    "device_id": "sensor-09",
+    "signal_strength": 43,
+    "battery_level": 22
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:55:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3681.37,
+    "hydrogen_sulfide_ppm": 65.69,
+    "carbon_monoxide_ppm": 3.22,
+    "oxygen_percent": 20.11,
+    "temperature_celsius": 29.99,
+    "humidity_percent": 30.81,
+    "pressure_hpa": 995.93,
+    "water_level_cm": 35.21,
+    "device_id": "sensor-06",
+    "signal_strength": 53,
+    "battery_level": 63
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:53:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 1602.81,
+    "hydrogen_sulfide_ppm": 28.6,
+    "carbon_monoxide_ppm": 4.15,
+    "oxygen_percent": 20.73,
+    "temperature_celsius": 23.0,
+    "humidity_percent": 50.63,
+    "pressure_hpa": 995.07,
+    "water_level_cm": 37.6,
+    "device_id": "sensor-09",
+    "signal_strength": 81,
+    "battery_level": 57
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:51:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 1146.67,
+    "hydrogen_sulfide_ppm": 57.97,
+    "carbon_monoxide_ppm": 2.87,
+    "oxygen_percent": 20.4,
+    "temperature_celsius": 25.28,
+    "humidity_percent": 61.94,
+    "pressure_hpa": 1001.35,
+    "water_level_cm": 30.13,
+    "device_id": "sensor-09",
+    "signal_strength": 78,
+    "battery_level": 34
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:49:46.561087Z"
+    },
+    "location_id": "site-001",
+    "methane_ppm": 17502.25,
+    "hydrogen_sulfide_ppm": 197.07,
+    "carbon_monoxide_ppm": 3.71,
+    "oxygen_percent": 17.53,
+    "temperature_celsius": 28.48,
+    "humidity_percent": 45.81,
+    "pressure_hpa": 999.93,
+    "water_level_cm": 4.46,
+    "device_id": "sensor-05",
+    "signal_strength": 79,
+    "battery_level": 35
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:47:46.561087Z"
+    },
+    "location_id": "site-003",
+    "methane_ppm": 3012.99,
+    "hydrogen_sulfide_ppm": 45.78,
+    "carbon_monoxide_ppm": 4.74,
+    "oxygen_percent": 19.77,
+    "temperature_celsius": 22.51,
+    "humidity_percent": 46.3,
+    "pressure_hpa": 1010.77,
+    "water_level_cm": 46.77,
+    "device_id": "sensor-09",
+    "signal_strength": 55,
+    "battery_level": 69
+  }
+]

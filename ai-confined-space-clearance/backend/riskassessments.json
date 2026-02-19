@@ -1,0 +1,1502 @@
+[
+  {
+    "timestamp": {
+      "$date": "2026-02-01T14:05:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 69,
+    "entry_decision": "CAUTION",
+    "risk_level": "WARNING",
+    "confidence": 0.885,
+    "sensor_reading": {
+      "methane_ppm": 17326.95,
+      "hydrogen_sulfide_ppm": 138.1,
+      "oxygen_percent": 18.02
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T14:03:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 18,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.853,
+    "sensor_reading": {
+      "methane_ppm": 3727.19,
+      "hydrogen_sulfide_ppm": 67.42,
+      "oxygen_percent": 20.15
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T14:01:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 7,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.852,
+    "sensor_reading": {
+      "methane_ppm": 1166.23,
+      "hydrogen_sulfide_ppm": 37.29,
+      "oxygen_percent": 19.74
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:59:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 9,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.914,
+    "sensor_reading": {
+      "methane_ppm": 1571.36,
+      "hydrogen_sulfide_ppm": 41.6,
+      "oxygen_percent": 20.11
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:57:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 19,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.87,
+    "sensor_reading": {
+      "methane_ppm": 3858.49,
+      "hydrogen_sulfide_ppm": 75.31,
+      "oxygen_percent": 21.35
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:55:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 10,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.924,
+    "sensor_reading": {
+      "methane_ppm": 955.74,
+      "hydrogen_sulfide_ppm": 61.86,
+      "oxygen_percent": 19.74
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:53:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 16,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.987,
+    "sensor_reading": {
+      "methane_ppm": 3461.12,
+      "hydrogen_sulfide_ppm": 62.39,
+      "oxygen_percent": 20.21
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:51:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 6,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.955,
+    "sensor_reading": {
+      "methane_ppm": 2112.45,
+      "hydrogen_sulfide_ppm": 12.54,
+      "oxygen_percent": 20.69
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:49:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 11,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.929,
+    "sensor_reading": {
+      "methane_ppm": 3818.44,
+      "hydrogen_sulfide_ppm": 20.47,
+      "oxygen_percent": 21.26
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:47:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 11,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.881,
+    "sensor_reading": {
+      "methane_ppm": 3254.66,
+      "hydrogen_sulfide_ppm": 26.67,
+      "oxygen_percent": 20.99
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:45:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 11,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.939,
+    "sensor_reading": {
+      "methane_ppm": 2656.57,
+      "hydrogen_sulfide_ppm": 40.74,
+      "oxygen_percent": 20.34
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:43:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 8,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.977,
+    "sensor_reading": {
+      "methane_ppm": 2837.05,
+      "hydrogen_sulfide_ppm": 11.43,
+      "oxygen_percent": 20.94
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:41:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 13,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.918,
+    "sensor_reading": {
+      "methane_ppm": 1981.33,
+      "hydrogen_sulfide_ppm": 66.94,
+      "oxygen_percent": 19.7
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:39:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 15,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.913,
+    "sensor_reading": {
+      "methane_ppm": 3604.89,
+      "hydrogen_sulfide_ppm": 48.39,
+      "oxygen_percent": 20.22
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:37:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 10,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.985,
+    "sensor_reading": {
+      "methane_ppm": 923.11,
+      "hydrogen_sulfide_ppm": 57.82,
+      "oxygen_percent": 20.56
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:35:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 8,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.933,
+    "sensor_reading": {
+      "methane_ppm": 1218.44,
+      "hydrogen_sulfide_ppm": 43.03,
+      "oxygen_percent": 20.18
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:33:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 14,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.861,
+    "sensor_reading": {
+      "methane_ppm": 1938.34,
+      "hydrogen_sulfide_ppm": 74.08,
+      "oxygen_percent": 21.19
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:31:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 13,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.963,
+    "sensor_reading": {
+      "methane_ppm": 1406.85,
+      "hydrogen_sulfide_ppm": 74.02,
+      "oxygen_percent": 20.99
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:29:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 13,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.923,
+    "sensor_reading": {
+      "methane_ppm": 2318.9,
+      "hydrogen_sulfide_ppm": 57.24,
+      "oxygen_percent": 21.39
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:27:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 7,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.979,
+    "sensor_reading": {
+      "methane_ppm": 1138.21,
+      "hydrogen_sulfide_ppm": 35.82,
+      "oxygen_percent": 20.72
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:25:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 14,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.899,
+    "sensor_reading": {
+      "methane_ppm": 3579.66,
+      "hydrogen_sulfide_ppm": 45.05,
+      "oxygen_percent": 19.9
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:23:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 6,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.976,
+    "sensor_reading": {
+      "methane_ppm": 1203.01,
+      "hydrogen_sulfide_ppm": 25.83,
+      "oxygen_percent": 20.93
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:21:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 20,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.92,
+    "sensor_reading": {
+      "methane_ppm": 3908.32,
+      "hydrogen_sulfide_ppm": 79.08,
+      "oxygen_percent": 19.61
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:19:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 76,
+    "entry_decision": "DENIED",
+    "risk_level": "CRITICAL",
+    "confidence": 0.903,
+    "sensor_reading": {
+      "methane_ppm": 14550.21,
+      "hydrogen_sulfide_ppm": 199.99,
+      "oxygen_percent": 17.66
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:17:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 11,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.937,
+    "sensor_reading": {
+      "methane_ppm": 2985.29,
+      "hydrogen_sulfide_ppm": 30.65,
+      "oxygen_percent": 20.39
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:15:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 8,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.956,
+    "sensor_reading": {
+      "methane_ppm": 2347.56,
+      "hydrogen_sulfide_ppm": 23.78,
+      "oxygen_percent": 20.73
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:13:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 80,
+    "entry_decision": "DENIED",
+    "risk_level": "CRITICAL",
+    "confidence": 0.888,
+    "sensor_reading": {
+      "methane_ppm": 19322.89,
+      "hydrogen_sulfide_ppm": 219.52,
+      "oxygen_percent": 17.58
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:11:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 9,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.914,
+    "sensor_reading": {
+      "methane_ppm": 1947.42,
+      "hydrogen_sulfide_ppm": 38.45,
+      "oxygen_percent": 21.49
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:09:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 61,
+    "entry_decision": "CAUTION",
+    "risk_level": "WARNING",
+    "confidence": 0.902,
+    "sensor_reading": {
+      "methane_ppm": 12395.07,
+      "hydrogen_sulfide_ppm": 125.27,
+      "oxygen_percent": 17.23
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:07:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 12,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.986,
+    "sensor_reading": {
+      "methane_ppm": 2905.34,
+      "hydrogen_sulfide_ppm": 42.14,
+      "oxygen_percent": 20.58
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:05:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 15,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.956,
+    "sensor_reading": {
+      "methane_ppm": 2929.61,
+      "hydrogen_sulfide_ppm": 63.32,
+      "oxygen_percent": 20.07
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:03:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 7,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.911,
+    "sensor_reading": {
+      "methane_ppm": 2234.18,
+      "hydrogen_sulfide_ppm": 17.46,
+      "oxygen_percent": 20.4
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:01:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 79,
+    "entry_decision": "DENIED",
+    "risk_level": "CRITICAL",
+    "confidence": 0.921,
+    "sensor_reading": {
+      "methane_ppm": 15414.85,
+      "hydrogen_sulfide_ppm": 210.27,
+      "oxygen_percent": 17.92
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:59:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 9,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.921,
+    "sensor_reading": {
+      "methane_ppm": 2176.82,
+      "hydrogen_sulfide_ppm": 34.69,
+      "oxygen_percent": 20.17
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:57:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 9,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.9,
+    "sensor_reading": {
+      "methane_ppm": 1083.46,
+      "hydrogen_sulfide_ppm": 48.08,
+      "oxygen_percent": 21.49
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:55:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 17,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.883,
+    "sensor_reading": {
+      "methane_ppm": 3670.97,
+      "hydrogen_sulfide_ppm": 62.39,
+      "oxygen_percent": 20.39
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:53:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 9,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.864,
+    "sensor_reading": {
+      "methane_ppm": 2909.54,
+      "hydrogen_sulfide_ppm": 19.51,
+      "oxygen_percent": 20.18
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:51:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 17,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.895,
+    "sensor_reading": {
+      "methane_ppm": 3267.04,
+      "hydrogen_sulfide_ppm": 68.62,
+      "oxygen_percent": 20.0
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:49:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 6,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.966,
+    "sensor_reading": {
+      "methane_ppm": 2098.96,
+      "hydrogen_sulfide_ppm": 14.13,
+      "oxygen_percent": 19.51
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:47:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 14,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.972,
+    "sensor_reading": {
+      "methane_ppm": 3831.44,
+      "hydrogen_sulfide_ppm": 42.28,
+      "oxygen_percent": 21.15
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:45:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 15,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.925,
+    "sensor_reading": {
+      "methane_ppm": 1929.51,
+      "hydrogen_sulfide_ppm": 76.48,
+      "oxygen_percent": 19.75
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:43:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 8,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.969,
+    "sensor_reading": {
+      "methane_ppm": 1155.35,
+      "hydrogen_sulfide_ppm": 44.73,
+      "oxygen_percent": 20.35
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:41:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 18,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.857,
+    "sensor_reading": {
+      "methane_ppm": 3917.54,
+      "hydrogen_sulfide_ppm": 66.12,
+      "oxygen_percent": 20.92
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:39:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 10,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.949,
+    "sensor_reading": {
+      "methane_ppm": 2810.95,
+      "hydrogen_sulfide_ppm": 30.39,
+      "oxygen_percent": 20.69
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:37:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 7,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.979,
+    "sensor_reading": {
+      "methane_ppm": 1631.39,
+      "hydrogen_sulfide_ppm": 27.66,
+      "oxygen_percent": 20.57
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:35:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 6,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.88,
+    "sensor_reading": {
+      "methane_ppm": 1974.88,
+      "hydrogen_sulfide_ppm": 13.21,
+      "oxygen_percent": 21.5
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:33:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 13,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.882,
+    "sensor_reading": {
+      "methane_ppm": 2773.79,
+      "hydrogen_sulfide_ppm": 51.45,
+      "oxygen_percent": 20.35
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:31:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 18,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.89,
+    "sensor_reading": {
+      "methane_ppm": 3757.48,
+      "hydrogen_sulfide_ppm": 68.97,
+      "oxygen_percent": 20.43
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:29:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 57,
+    "entry_decision": "CAUTION",
+    "risk_level": "WARNING",
+    "confidence": 0.941,
+    "sensor_reading": {
+      "methane_ppm": 11579.62,
+      "hydrogen_sulfide_ppm": 107.75,
+      "oxygen_percent": 17.61
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:27:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 16,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.969,
+    "sensor_reading": {
+      "methane_ppm": 3313.8,
+      "hydrogen_sulfide_ppm": 61.48,
+      "oxygen_percent": 21.13
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:25:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 18,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.975,
+    "sensor_reading": {
+      "methane_ppm": 3373.89,
+      "hydrogen_sulfide_ppm": 72.91,
+      "oxygen_percent": 20.17
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:23:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 14,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.884,
+    "sensor_reading": {
+      "methane_ppm": 2332.26,
+      "hydrogen_sulfide_ppm": 63.27,
+      "oxygen_percent": 20.49
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:21:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 8,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.926,
+    "sensor_reading": {
+      "methane_ppm": 1918.46,
+      "hydrogen_sulfide_ppm": 31.0,
+      "oxygen_percent": 19.56
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:19:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 9,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.89,
+    "sensor_reading": {
+      "methane_ppm": 3134.53,
+      "hydrogen_sulfide_ppm": 19.13,
+      "oxygen_percent": 20.53
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:17:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 11,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.911,
+    "sensor_reading": {
+      "methane_ppm": 1543.37,
+      "hydrogen_sulfide_ppm": 53.06,
+      "oxygen_percent": 21.04
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:15:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 9,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.929,
+    "sensor_reading": {
+      "methane_ppm": 1024.8,
+      "hydrogen_sulfide_ppm": 51.15,
+      "oxygen_percent": 20.44
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:13:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 10,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.972,
+    "sensor_reading": {
+      "methane_ppm": 2227.11,
+      "hydrogen_sulfide_ppm": 34.95,
+      "oxygen_percent": 20.1
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:11:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 13,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.892,
+    "sensor_reading": {
+      "methane_ppm": 1504.18,
+      "hydrogen_sulfide_ppm": 72.67,
+      "oxygen_percent": 20.96
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:09:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 11,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.881,
+    "sensor_reading": {
+      "methane_ppm": 3183.56,
+      "hydrogen_sulfide_ppm": 27.7,
+      "oxygen_percent": 21.17
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:07:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 13,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.988,
+    "sensor_reading": {
+      "methane_ppm": 2186.96,
+      "hydrogen_sulfide_ppm": 56.97,
+      "oxygen_percent": 19.82
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:05:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 10,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.914,
+    "sensor_reading": {
+      "methane_ppm": 1916.97,
+      "hydrogen_sulfide_ppm": 39.66,
+      "oxygen_percent": 20.91
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:03:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 4,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.942,
+    "sensor_reading": {
+      "methane_ppm": 845.92,
+      "hydrogen_sulfide_ppm": 19.47,
+      "oxygen_percent": 21.14
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T12:01:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 68,
+    "entry_decision": "CAUTION",
+    "risk_level": "WARNING",
+    "confidence": 0.874,
+    "sensor_reading": {
+      "methane_ppm": 13979.97,
+      "hydrogen_sulfide_ppm": 149.81,
+      "oxygen_percent": 17.85
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:59:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 12,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.943,
+    "sensor_reading": {
+      "methane_ppm": 1796.78,
+      "hydrogen_sulfide_ppm": 61.68,
+      "oxygen_percent": 20.39
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:57:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 11,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.951,
+    "sensor_reading": {
+      "methane_ppm": 3172.56,
+      "hydrogen_sulfide_ppm": 27.69,
+      "oxygen_percent": 19.95
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:55:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 13,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.974,
+    "sensor_reading": {
+      "methane_ppm": 2157.67,
+      "hydrogen_sulfide_ppm": 58.73,
+      "oxygen_percent": 20.98
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:53:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 11,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.967,
+    "sensor_reading": {
+      "methane_ppm": 3902.37,
+      "hydrogen_sulfide_ppm": 14.9,
+      "oxygen_percent": 21.0
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:51:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 15,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.952,
+    "sensor_reading": {
+      "methane_ppm": 2660.82,
+      "hydrogen_sulfide_ppm": 69.57,
+      "oxygen_percent": 20.47
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:49:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 6,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.906,
+    "sensor_reading": {
+      "methane_ppm": 866.48,
+      "hydrogen_sulfide_ppm": 30.29,
+      "oxygen_percent": 20.73
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:47:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 11,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.897,
+    "sensor_reading": {
+      "methane_ppm": 3961.96,
+      "hydrogen_sulfide_ppm": 13.43,
+      "oxygen_percent": 20.69
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:45:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 12,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.964,
+    "sensor_reading": {
+      "methane_ppm": 3942.34,
+      "hydrogen_sulfide_ppm": 27.06,
+      "oxygen_percent": 19.8
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:43:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 55,
+    "entry_decision": "CAUTION",
+    "risk_level": "WARNING",
+    "confidence": 0.939,
+    "sensor_reading": {
+      "methane_ppm": 8301.33,
+      "hydrogen_sulfide_ppm": 153.26,
+      "oxygen_percent": 18.71
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:41:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 12,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.883,
+    "sensor_reading": {
+      "methane_ppm": 1113.98,
+      "hydrogen_sulfide_ppm": 67.19,
+      "oxygen_percent": 20.17
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:39:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 60,
+    "entry_decision": "CAUTION",
+    "risk_level": "WARNING",
+    "confidence": 0.936,
+    "sensor_reading": {
+      "methane_ppm": 12593.09,
+      "hydrogen_sulfide_ppm": 115.32,
+      "oxygen_percent": 17.27
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:37:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 19,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.972,
+    "sensor_reading": {
+      "methane_ppm": 3396.25,
+      "hydrogen_sulfide_ppm": 79.27,
+      "oxygen_percent": 21.42
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:35:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 16,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.859,
+    "sensor_reading": {
+      "methane_ppm": 3476.78,
+      "hydrogen_sulfide_ppm": 62.65,
+      "oxygen_percent": 20.89
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:33:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 11,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.975,
+    "sensor_reading": {
+      "methane_ppm": 3637.47,
+      "hydrogen_sulfide_ppm": 24.41,
+      "oxygen_percent": 21.24
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:31:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 69,
+    "entry_decision": "CAUTION",
+    "risk_level": "WARNING",
+    "confidence": 0.984,
+    "sensor_reading": {
+      "methane_ppm": 18900.22,
+      "hydrogen_sulfide_ppm": 138.32,
+      "oxygen_percent": 18.03
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:29:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 6,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.981,
+    "sensor_reading": {
+      "methane_ppm": 1297.52,
+      "hydrogen_sulfide_ppm": 28.13,
+      "oxygen_percent": 20.39
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:27:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 16,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.901,
+    "sensor_reading": {
+      "methane_ppm": 3233.6,
+      "hydrogen_sulfide_ppm": 61.71,
+      "oxygen_percent": 19.66
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:25:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 10,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.912,
+    "sensor_reading": {
+      "methane_ppm": 2418.67,
+      "hydrogen_sulfide_ppm": 33.57,
+      "oxygen_percent": 20.79
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:23:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 15,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.873,
+    "sensor_reading": {
+      "methane_ppm": 3546.89,
+      "hydrogen_sulfide_ppm": 49.16,
+      "oxygen_percent": 19.55
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:21:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 73,
+    "entry_decision": "DENIED",
+    "risk_level": "CRITICAL",
+    "confidence": 0.857,
+    "sensor_reading": {
+      "methane_ppm": 12813.55,
+      "hydrogen_sulfide_ppm": 202.5,
+      "oxygen_percent": 17.54
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:19:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 5,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.883,
+    "sensor_reading": {
+      "methane_ppm": 1644.02,
+      "hydrogen_sulfide_ppm": 10.87,
+      "oxygen_percent": 19.84
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:17:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 14,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.942,
+    "sensor_reading": {
+      "methane_ppm": 2642.18,
+      "hydrogen_sulfide_ppm": 58.76,
+      "oxygen_percent": 21.09
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:15:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 12,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.9,
+    "sensor_reading": {
+      "methane_ppm": 1482.24,
+      "hydrogen_sulfide_ppm": 64.33,
+      "oxygen_percent": 21.3
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:13:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 16,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.867,
+    "sensor_reading": {
+      "methane_ppm": 2631.52,
+      "hydrogen_sulfide_ppm": 73.26,
+      "oxygen_percent": 20.55
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:11:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 13,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.859,
+    "sensor_reading": {
+      "methane_ppm": 3953.81,
+      "hydrogen_sulfide_ppm": 33.94,
+      "oxygen_percent": 20.94
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:09:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 15,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.913,
+    "sensor_reading": {
+      "methane_ppm": 2060.99,
+      "hydrogen_sulfide_ppm": 77.35,
+      "oxygen_percent": 20.69
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:07:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 11,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.989,
+    "sensor_reading": {
+      "methane_ppm": 2513.51,
+      "hydrogen_sulfide_ppm": 40.85,
+      "oxygen_percent": 20.21
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:05:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 17,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.913,
+    "sensor_reading": {
+      "methane_ppm": 3129.9,
+      "hydrogen_sulfide_ppm": 73.28,
+      "oxygen_percent": 20.17
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:03:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 12,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.977,
+    "sensor_reading": {
+      "methane_ppm": 1790.8,
+      "hydrogen_sulfide_ppm": 57.03,
+      "oxygen_percent": 21.49
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:01:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 10,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.887,
+    "sensor_reading": {
+      "methane_ppm": 3046.56,
+      "hydrogen_sulfide_ppm": 20.72,
+      "oxygen_percent": 20.65
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:59:46.561087Z"
+    },
+    "location_id": "site-002",
+    "risk_score": 73,
+    "entry_decision": "DENIED",
+    "risk_level": "CRITICAL",
+    "confidence": 0.892,
+    "sensor_reading": {
+      "methane_ppm": 19322.14,
+      "hydrogen_sulfide_ppm": 167.04,
+      "oxygen_percent": 18.41
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:57:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 13,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.988,
+    "sensor_reading": {
+      "methane_ppm": 3162.82,
+      "hydrogen_sulfide_ppm": 40.55,
+      "oxygen_percent": 20.74
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:55:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 17,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.932,
+    "sensor_reading": {
+      "methane_ppm": 3681.37,
+      "hydrogen_sulfide_ppm": 65.69,
+      "oxygen_percent": 20.11
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:53:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 7,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.978,
+    "sensor_reading": {
+      "methane_ppm": 1602.81,
+      "hydrogen_sulfide_ppm": 28.6,
+      "oxygen_percent": 20.73
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:51:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 10,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.935,
+    "sensor_reading": {
+      "methane_ppm": 1146.67,
+      "hydrogen_sulfide_ppm": 57.97,
+      "oxygen_percent": 20.4
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:49:46.561087Z"
+    },
+    "location_id": "site-001",
+    "risk_score": 77,
+    "entry_decision": "DENIED",
+    "risk_level": "CRITICAL",
+    "confidence": 0.92,
+    "sensor_reading": {
+      "methane_ppm": 17502.25,
+      "hydrogen_sulfide_ppm": 197.07,
+      "oxygen_percent": 17.53
+    }
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T10:47:46.561087Z"
+    },
+    "location_id": "site-003",
+    "risk_score": 13,
+    "entry_decision": "ALLOWED",
+    "risk_level": "SAFE",
+    "confidence": 0.898,
+    "sensor_reading": {
+      "methane_ppm": 3012.99,
+      "hydrogen_sulfide_ppm": 45.78,
+      "oxygen_percent": 19.77
+    }
+  }
+]

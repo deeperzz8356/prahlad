@@ -1,0 +1,93 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+// WiFi Configuration
+#define WIFI_SSID "your-wifi-network"
+#define WIFI_PASSWORD "your-wifi-password"
+#define WIFI_TIMEOUT_MS 10000
+#define WIFI_RETRY_ATTEMPTS 3
+
+// Backend Configuration
+#define BACKEND_URL "https://your-backend.com"
+#define API_ENDPOINT "/api/v1/assess-risk"
+#define HEALTH_ENDPOINT "/api/v1/health"
+
+// MQTT Configuration (Alternative to HTTP)
+#define MQTT_BROKER "your-mqtt-broker.com"
+#define MQTT_PORT 1883
+#define MQTT_USERNAME "your-mqtt-username"
+#define MQTT_PASSWORD "your-mqtt-password"
+#define MQTT_TOPIC_SENSOR_DATA "confined-space/sensor-data"
+#define MQTT_TOPIC_ENTRY_DECISION "confined-space/entry-decision"
+
+// Device Configuration
+#define DEVICE_ID "esp32-001"
+#define LOCATION_ID "site-001"
+#define FIRMWARE_VERSION "1.0.0"
+
+// Sensor Configuration
+#define SENSOR_READ_INTERVAL_MS 2000
+#define SENSOR_WARMUP_TIME_MS 30000
+
+// Gas Sensor Pins (Analog)
+#define MQ4_PIN 36      // Methane (CH4)
+#define MQ136_PIN 39    // Hydrogen Sulfide (H2S)
+#define MQ7_PIN 34      // Carbon Monoxide (CO)
+#define O2_SENSOR_PIN 35 // Oxygen sensor
+
+// Environmental Sensor (I2C)
+#define BME280_SDA_PIN 21
+#define BME280_SCL_PIN 22
+#define BME280_I2C_ADDRESS 0x76
+
+// Ultrasonic Sensor (Water Level)
+#define ULTRASONIC_TRIG_PIN 5
+#define ULTRASONIC_ECHO_PIN 18
+
+// Alert System Pins
+#define LED_RED_PIN 12
+#define LED_YELLOW_PIN 13
+#define LED_GREEN_PIN 14
+#define BUZZER_PIN 15
+
+// Camera Configuration
+#define CAMERA_MODEL_AI_THINKER
+#define CAMERA_FRAME_SIZE FRAMESIZE_SVGA
+#define CAMERA_JPEG_QUALITY 12
+
+// Safety Thresholds (Emergency Rules)
+#define METHANE_THRESHOLD 5000.0        // ppm
+#define H2S_THRESHOLD 100.0             // ppm
+#define CO_THRESHOLD 1000.0             // ppm (additional safety)
+#define OXYGEN_MIN_THRESHOLD 19.5       // percent
+#define OXYGEN_MAX_THRESHOLD 23.5       // percent (oxygen enrichment)
+
+// Communication Settings
+#define HTTP_TIMEOUT_MS 500
+#define RETRY_ATTEMPTS 3
+#define RETRY_DELAY_BASE_MS 1000        // Exponential backoff: 1s, 2s, 4s
+
+// Data Transmission
+#define JSON_BUFFER_SIZE 1024
+#define TRANSMISSION_QUEUE_SIZE 10
+
+// System Settings
+#define WATCHDOG_TIMEOUT_MS 30000
+#define STATUS_LED_BLINK_INTERVAL_MS 500
+#define EMERGENCY_ALERT_DURATION_MS 5000
+
+// Calibration Settings
+#define SENSOR_CALIBRATION_SAMPLES 100
+#define CALIBRATION_INTERVAL_HOURS 24
+
+// Debug Settings
+#define DEBUG_SERIAL_SPEED 115200
+#define DEBUG_ENABLED true
+#define LOG_LEVEL 3  // 0=ERROR, 1=WARN, 2=INFO, 3=DEBUG
+
+// Power Management
+#define DEEP_SLEEP_ENABLED false
+#define BATTERY_LOW_THRESHOLD 3.3       // Volts
+#define POWER_SAVE_MODE_THRESHOLD 3.5   // Volts
+
+#endif // CONFIG_H

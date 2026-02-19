@@ -1,0 +1,32 @@
+[
+  {
+    "timestamp": {
+      "$date": "2026-02-01T09:05:46.562529Z"
+    },
+    "location_id": "site-001",
+    "event_type": "HIGH_METHANE_DETECTION",
+    "severity": "CRITICAL",
+    "message": "Methane exceeded safe limits",
+    "status": "RESOLVED"
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T11:05:46.562529Z"
+    },
+    "location_id": "site-002",
+    "event_type": "LOW_OXYGEN",
+    "severity": "CRITICAL",
+    "message": "Oxygen below 19.5%",
+    "status": "RESOLVED"
+  },
+  {
+    "timestamp": {
+      "$date": "2026-02-01T13:05:46.562529Z"
+    },
+    "location_id": "site-003",
+    "event_type": "HIGH_H2S_DETECTION",
+    "severity": "CRITICAL",
+    "message": "H2S exceeded safe limits",
+    "status": "RESOLVED"
+  }
+]
