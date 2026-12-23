@@ -1,14 +1,14 @@
 # AI-Based Confined Space Entry Clearance System
 
-A safety-critical IoT system for confined space entry risk assessment using real-time sensors and machine learning.
+An experimental IoT project exploring confined-space risk assessment using sensors and machine learning. Its performance and safety have not been independently validated.
 
 ## Safety Notice
 
-This is a safety-critical system. Always follow proper safety protocols and regulatory requirements. Never rely solely on automated systems for life-safety decisions. Human oversight is required.
+This prototype is not validated for safety-critical use. Do not use it to make confined-space entry or life-safety decisions. Follow applicable safety protocols and seek qualified human supervision.
 
 ## Features
 
-- Real-time risk assessment with sub-second predictions
+- Risk-assessment code and sensor data handling
 - Multi-sensor monitoring (CH4, H2S, CO, O2, temperature, humidity, pressure, water level)
 - Three-tier architecture (ESP32 edge, FastAPI backend, React dashboard)
 - Safety fallbacks with emergency rules and confidence thresholds
@@ -16,11 +16,13 @@ This is a safety-critical system. Always follow proper safety protocols and regu
 
 ## Risk Levels
 
+The following labels are described by the project; they have not been independently validated as safe entry criteria.
+
 | Score | Decision | Description |
 |------:|----------|-------------|
-| 0-30  | ALLOWED  | Safe for entry |
-| 31-70 | CAUTION  | Proceed with care |
-| 71-100| DENIED   | Entry not permitted |
+| 0-30  | ALLOWED  | Project category; not a safety clearance |
+| 31-70 | CAUTION  | Project category; not a safety clearance |
+| 71-100| DENIED   | Project category; not a safety clearance |
 
 ## Architecture
 
